@@ -1,0 +1,28 @@
+# Backend config (ConfigMap) + a Secret consumed by the backend.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: backend-config
+  namespace: shop
+data:
+  GREETING: "Hello from the backend API"
+  COLOR: "teal"
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: backend-secret
+  namespace: shop
+type: Opaque
+stringData:
+  API_KEY: "super-secret-key-123"
+---
+# Frontend config: tells the frontend where the backend lives (cluster DNS).
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: frontend-config
+  namespace: shop
+data:
+  GREETING: "Hello from the frontend"
+  BACKEND_URL: "http://backend:3000"

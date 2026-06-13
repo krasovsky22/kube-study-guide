@@ -1,0 +1,9 @@
+{
+  "name": "frontend-app",
+  "version": "1.0.0",
+  "description": "Final-project frontend that calls the backend over cluster DNS",
+  "main": "frontend-server.js",
+  "scripts": {
+    "start": "node frontend-server.js"
+  }
+}

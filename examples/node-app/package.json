@@ -1,0 +1,10 @@
+{
+  "name": "k8s-node-app",
+  "version": "1.0.0",
+  "description": "Tiny Node.js app used throughout the Kubernetes course",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
